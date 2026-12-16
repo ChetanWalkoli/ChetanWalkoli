@@ -1,0 +1,121 @@
+{
+  "username": "ChetanWalkoli",
+  "shortName": "CHETAN",
+  "role": "Full stack developer building real-world web apps & AI tools",
+  "location": "Pune, India",
+  "photo": "profile/avatar.jpg",
+  "photoCrop": {
+    "x": 0.0,
+    "y": 0.0,
+    "size": 1.0,
+    "autoFace": true
+  },
+  "about": [
+    {
+      "message": "feat: building BenClub & AI-powered web apps",
+      "date": "today"
+    },
+    {
+      "message": "chore: learning Docker, AWS & TypeScript backends",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched Portfolio & online quiz platform Quizzz",
+      "date": "last month"
+    },
+    {
+      "message": "init: started building on GitHub with MERN stack",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Java",
+    "JavaScript",
+    "TypeScript",
+    "HTML5",
+    "CSS3",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "MySQL",
+    "AWS",
+    "Docker",
+    "Git",
+    "Figma"
+  ],
+  "projects": [
+    {
+      "name": "Interview-Ai",
+      "url": "https://github.com/ChetanWalkoli/Interview-Ai",
+      "description": "Full-stack AI interview prep platform with resume PDF analysis and Gemini feedback.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "Gemini AI"]
+    },
+    {
+      "name": "BenClub",
+      "url": "https://github.com/ChetanWalkoli/BenClub",
+      "description": "AI-powered offline-capable collaborative visual canvas built with React Flow and Yjs.",
+      "language": "TypeScript",
+      "tags": ["React Flow", "Yjs", "MongoDB"]
+    },
+    {
+      "name": "FixMyCampus",
+      "url": "https://github.com/ChetanWalkoli/FixMyCampus",
+      "description": "MERN campus maintenance and complaint platform for students, admins, and staff.",
+      "language": "JavaScript",
+      "tags": ["MERN", "React", "Express"]
+    },
+    {
+      "name": "Xzy.Ai",
+      "url": "https://github.com/ChetanWalkoli/Xzy.Ai",
+      "description": "AI Humanizer SaaS modular monolith with React frontend, Express API, and BullMQ worker.",
+      "language": "TypeScript",
+      "tags": ["TypeScript", "Express", "BullMQ"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@_chetan_walkoli_1845",
+      "url": "https://instagram.com/_chetan_walkoli_1845",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "ChetanWalkoli",
+      "url": "https://github.com/ChetanWalkoli",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "chetan-walkoli",
+      "url": "https://linkedin.com/in/chetan-walkoli",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "chetanwalkoli45@gmail.com",
+      "url": "mailto:chetanwalkoli45@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
