@@ -44,6 +44,11 @@
 .sb11 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.575s infinite both; }
 .sb12 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.620s infinite both; }
 .sb13 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.665s infinite both; }
+.sb14 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.710s infinite both; }
+.sb15 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.755s infinite both; }
+.sb16 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.800s infinite both; }
+.sb17 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.845s infinite both; }
+.sb18 { animation: dropIn 12s cubic-bezier(0.22, 1, 0.36, 1) 0.890s infinite both; }
   
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after {
@@ -98,7 +103,7 @@
         <rect class="s-blk sb7" x="81" y="130" width="16" height="16" rx="3.2" fill="#9A0B10"/>
         <rect class="s-blk sb7" x="101" y="130" width="16" height="16" rx="3.2" fill="#9A0B10"/>
       
-        <text class="s-num sb7" x="99" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">158</text>
+        <text class="s-num sb7" x="99" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">147</text>
         <text x="99" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#7A5E5A">Commits</text>
       </g>
     
@@ -136,10 +141,14 @@
       <g>
         <line x1="409" y1="290" x2="473" y2="290" stroke="#EAD3CC" stroke-width="1.5"/>
         
-        <rect class="s-blk sb12" x="423" y="270" width="16" height="16" rx="3.2" fill="#F1E2DD"/>
-        <rect class="s-blk sb12" x="443" y="270" width="16" height="16" rx="3.2" fill="#F1E2DD"/>
+        <rect class="s-blk sb12" x="423" y="270" width="16" height="16" rx="3.2" fill="#F7C6BF"/>
+        <rect class="s-blk sb12" x="443" y="270" width="16" height="16" rx="3.2" fill="#F7C6BF"/>
       
-        <text class="s-num sb12" x="441" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">0</text>
+
+        <rect class="s-blk sb13" x="423" y="250" width="16" height="16" rx="3.2" fill="#9A0B10"/>
+        <rect class="s-blk sb13" x="443" y="250" width="16" height="16" rx="3.2" fill="#9A0B10"/>
+      
+        <text class="s-num sb13" x="441" y="238" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">1</text>
         <text x="441" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#7A5E5A">Stars</text>
       </g>
     
@@ -147,10 +156,26 @@
       <g>
         <line x1="523" y1="290" x2="587" y2="290" stroke="#EAD3CC" stroke-width="1.5"/>
         
-        <rect class="s-blk sb13" x="537" y="270" width="16" height="16" rx="3.2" fill="#F1E2DD"/>
-        <rect class="s-blk sb13" x="557" y="270" width="16" height="16" rx="3.2" fill="#F1E2DD"/>
+        <rect class="s-blk sb14" x="537" y="270" width="16" height="16" rx="3.2" fill="#F7C6BF"/>
+        <rect class="s-blk sb14" x="557" y="270" width="16" height="16" rx="3.2" fill="#F7C6BF"/>
       
-        <text class="s-num sb13" x="555" y="258" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">0</text>
+
+        <rect class="s-blk sb15" x="537" y="250" width="16" height="16" rx="3.2" fill="#F7C6BF"/>
+        <rect class="s-blk sb15" x="557" y="250" width="16" height="16" rx="3.2" fill="#F7C6BF"/>
+      
+
+        <rect class="s-blk sb16" x="537" y="230" width="16" height="16" rx="3.2" fill="#F08A80"/>
+        <rect class="s-blk sb16" x="557" y="230" width="16" height="16" rx="3.2" fill="#F08A80"/>
+      
+
+        <rect class="s-blk sb17" x="537" y="210" width="16" height="16" rx="3.2" fill="#E1141A"/>
+        <rect class="s-blk sb17" x="557" y="210" width="16" height="16" rx="3.2" fill="#E1141A"/>
+      
+
+        <rect class="s-blk sb18" x="537" y="190" width="16" height="16" rx="3.2" fill="#9A0B10"/>
+        <rect class="s-blk sb18" x="557" y="190" width="16" height="16" rx="3.2" fill="#9A0B10"/>
+      
+        <text class="s-num sb18" x="555" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#1E0B0C">24</text>
         <text x="555" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#7A5E5A">Repos</text>
       </g>
     
