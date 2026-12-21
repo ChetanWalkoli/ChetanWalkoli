@@ -505,6 +505,7 @@
 <rect class="cal-sq cw51" x="826.5" y="189.5" width="12.5" height="12.5" rx="2.6" fill="#5A0D12"/>
 <rect class="cal-sq cw51" x="826.5" y="205.0" width="12.5" height="12.5" rx="2.6" fill="#9A1218"/>
 <rect class="cal-sq cw52" x="842.0" y="112.0" width="12.5" height="12.5" rx="2.6" fill="#24100F"/>
+<rect class="cal-sq cw52" x="842.0" y="127.5" width="12.5" height="12.5" rx="2.6" fill="#24100F"/>
     <rect class="st-sq st0" x="794.9" y="204.4" width="13.7" height="13.7" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.3"/>
 <rect class="st-sq st1" x="810.4" y="111.4" width="13.7" height="13.7" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.3"/>
 <rect class="st-sq st2" x="810.4" y="126.9" width="13.7" height="13.7" rx="3" fill="#FF5A5E" stroke="#FBF3EC" stroke-width="1.3"/>
@@ -538,13 +539,13 @@
       <rect x="14" y="16" width="8" height="40" rx="2.5" fill="#9A1218"/>
       <text x="34" y="27" font-size="11" font-weight="700" fill="#A98F8B">TOTAL CONTRIBUTIONS</text>
       <text x="34" y="54" font-size="22" font-weight="700" fill="#FBF3EC">182</text>
-      <text x="330" y="52" text-anchor="end" font-size="11" fill="#A98F8B">Dec 21, 2025 – Dec 20, 2026</text>
+      <text x="330" y="52" text-anchor="end" font-size="11" fill="#A98F8B">Dec 21, 2025 – Dec 21, 2026</text>
 
       <rect x="0" y="84" width="344" height="72" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
       <rect x="14" y="100" width="8" height="40" rx="2.5" fill="#E1141A"/>
       <text x="34" y="111" font-size="11" font-weight="700" fill="#A98F8B">CURRENT STREAK</text>
-      <text x="34" y="138" font-size="22" font-weight="700" fill="#FBF3EC">15 days</text>
-      <text x="330" y="136" text-anchor="end" font-size="11" fill="#A98F8B">Dec 5 – Dec 19, 2026</text>
+      <text x="34" y="138" font-size="22" font-weight="700" fill="#FBF3EC">0 days</text>
+      <text x="330" y="136" text-anchor="end" font-size="11" fill="#A98F8B">No active streak</text>
 
       <rect x="0" y="168" width="344" height="72" rx="10" fill="#24100F" stroke="#E1141A" stroke-width="1.2"/>
       <rect x="14" y="184" width="8" height="40" rx="2.5" fill="#FF5A5E"/>
